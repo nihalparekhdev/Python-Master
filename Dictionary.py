@@ -17,7 +17,7 @@ personal_info = [
         'city': 'New York'
     },
     {
-        'name': 'Parth',
+        'name': 'Parth',    
         'age': 30,
         'city': 'Los Angeles'
     }
@@ -76,4 +76,26 @@ print('User after adding country:', user)
 #Clearing a dictionary
 user.clear()
 print('User after clearing:', user)
+
+#Dictionary keys :- the are immutable, 99% they are string and unique
+user = {
+    "name": "John Doe",
+    "age": 30,
+}
+print(user["name"])  # Output: John Doe
+print(user["age"])   # Output: 30
+
+
+
+
+#Dictionary methods :- they are predefined methods with specific functionality
+
+my_dict = {'name': 'John', 'age': 25, 'city': 'New York'}
+
+print(my_dict.keys())  # Output: dict_keys(['name', 'age', 'city'])
+print(my_dict.values())  # Output: dict_values(['John', 25, 'New York'])
+print(my_dict.items())  # Output: dict_items([('name', 'John'), ('age', 25), ('city', 'New York')])
+print(my_dict.get('name'))  # Output: John
+print(my_dict.popitem())
+print(my_dict)  # Output: {'name': 'John', 'age': 25}
 
