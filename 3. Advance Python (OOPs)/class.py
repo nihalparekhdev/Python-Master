@@ -16,7 +16,6 @@ print(dog1.name)
 print(dog1.age)
 
 #Understand the methods and class attributes
-
 class PlayerCharacter: 
 	#class object attribute
     membership = True
