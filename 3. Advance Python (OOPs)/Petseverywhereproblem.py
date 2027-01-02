@@ -31,5 +31,9 @@ class Tom(Cat):
 
 
 my_cats = [Simon('Simon', 12), Sally('Sally', 13), Tom('Tom', 14)]
+
+# 3 Instantiate the Pet class with all your cats use variable my_pets.
 my_pets = Pets(my_cats)
+
+# 4 Output all the cats walking using the my_pets instance.
 my_pets.walk()
